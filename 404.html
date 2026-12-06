@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="darkreader-lock">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#081224" media="(prefers-color-scheme: dark)">
+  <title>404 — Luke W. Zearfoss</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    :root {
+      --bg: #f6f2e9;
+      --paper: #fffdf8;
+      --text: #0e244c;
+      --top-bar: #0e244c;
+      --gold: #b08a47;
+      --link: #0e244c;
+      --visited: #6b2d6c;
+      --hover: #8b1e3f;
+      --rule: #d6cbb8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081224;
+        --paper: #0e1c36;
+        --text: #f3eee3;
+        --top-bar: #d4af6a;
+        --gold: #d4af6a;
+        --link: #f3eee3;
+        --visited: #c9a9dc;
+        --hover: #e6c88a;
+        --rule: #243656;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background-color: var(--bg); min-height: 100%; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      margin: 0;
+      min-height: 100dvh;
+      padding: 40px 16px;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    a:link { color: var(--link); }
+    a:visited { color: var(--visited); }
+    a:hover { color: var(--hover); }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+      border-top: 4px solid var(--top-bar);
+      padding: 28px 24px;
+    }
+
+    h1 { margin: 0 0 12px; color: var(--text); }
+
+    hr {
+      border: 0;
+      border-top: 2px solid var(--gold);
+      margin: 14px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>404 &mdash; Page Not Found</h1>
+    <hr>
+    <p>There is nothing at this address.</p>
+    <p><a href="/"><strong>Return to luke.zone</strong></a></p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="darkreader-lock">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#081224" media="(prefers-color-scheme: dark)">
+  <title>Luke W. Zearfoss</title>
+  <meta name="description" content="Personal website of Luke W. Zearfoss.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    :root {
+      --bg: #f6f2e9;
+      --paper: #fffdf8;
+      --text: #0e244c;
+      --top-bar: #0e244c;
+      --gold: #b08a47;
+      --link: #0e244c;
+      --visited: #6b2d6c;
+      --hover: #8b1e3f;
+      --muted: #4b5563;
+      --rule: #d6cbb8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081224;
+        --paper: #0e1c36;
+        --text: #f3eee3;
+        --top-bar: #d4af6a;
+        --gold: #d4af6a;
+        --link: #f3eee3;
+        --visited: #c9a9dc;
+        --hover: #e6c88a;
+        --muted: #a8b4c7;
+        --rule: #243656;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background-color: var(--bg);
+      min-height: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      margin: 0;
+      min-height: 100dvh;
+      padding: 24px 16px 36px;
+      line-height: 1.5;
+    }
+
+    a:link { color: var(--link); }
+    a:visited { color: var(--visited); }
+    a:hover { color: var(--hover); }
+    a:active { color: var(--hover); }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+      border-top: 4px solid var(--top-bar);
+      padding: 26px 34px 24px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .wordmark {
+      margin: 0;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .wordmark .cap { font-size: 2.2rem; }
+    .wordmark .rest { font-size: 1.38rem; }
+
+    .tagline {
+      margin: 7px 0 2px;
+      font-size: 0.96rem;
+      font-weight: bold;
+      color: var(--text);
+    }
+
+    .domain {
+      margin: 0;
+      font-size: 0.86rem;
+      font-weight: bold;
+      color: var(--gold);
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 16px 0;
+    }
+
+    hr.double-gold {
+      border-top: 2px solid var(--gold);
+      border-bottom: 1px solid var(--rule);
+      height: 3px;
+      margin: 14px 0 16px;
+    }
+
+    .bio {
+      max-width: 620px;
+      margin: 16px auto;
+      text-align: center;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+
+    .bio p { margin: 0; }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 36px;
+      max-width: 680px;
+      margin: 12px auto 16px;
+    }
+
+    .links-grid ul {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .links-grid li {
+      margin: 14px 0;
+    }
+
+    .links-grid li::marker {
+      color: var(--gold);
+    }
+
+    .links-grid li > a {
+      font-size: 1.08rem;
+      font-weight: bold;
+    }
+
+    .link-note {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    footer {
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    footer p { margin: 10px 0; }
+
+    .copyright {
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--text);
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 18px 18px 20px; }
+      .wordmark .cap { font-size: 1.7rem; }
+      .wordmark .rest { font-size: 1.1rem; }
+      .links-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="wordmark">
+        <span class="cap">L</span><span class="rest">UKE</span>
+        <span class="cap">W.</span>
+        <span class="cap">Z</span><span class="rest">EARFOSS</span>
+      </p>
+      <p class="tagline">Senior Software Engineer &bull; Google Cloud Storage</p>
+      <p class="domain">luke.zone</p>
+    </header>
+
+    <hr class="double-gold">
+
+    <main>
+      <section class="bio">
+        <p>
+          Welcome to my corner of the internet. I build software, tinker with
+          homelab infrastructure, and prefer things that are fast, simple, and
+          built to last.
+        </p>
+      </section>
+
+      <hr>
+
+      <nav aria-label="Links" class="links-grid">
+        <ul>
+          <li>
+            <a href="https://github.com/LWZearfoss">GitHub</a>
+            <span class="link-note">Source code, projects, and repositories</span>
+          </li>
+          <li>
+            <a href="mailto:LWZearfoss@gmail.com">Email</a>
+            <span class="link-note">LWZearfoss@gmail.com</span>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <a href="https://www.linkedin.com/in/LWZearfoss">LinkedIn</a>
+            <span class="link-note">Work history and professional profile</span>
+          </li>
+          <li>
+            <a href="/resume.html">Resume</a>
+            <span class="link-note">View inline or <a href="/resume.pdf">download PDF</a></span>
+          </li>
+        </ul>
+      </nav>
+    </main>
+
+    <hr>
+
+    <footer>
+      <p>
+        If you have any comments about this web page, you can write me at
+        <a href="mailto:LWZearfoss@gmail.com">LWZearfoss@gmail.com</a>.
+        However, due to the limited number of personnel in my office (one),
+        replies may occasionally be delayed.
+      </p>
+      <p class="copyright">
+        Copyright &copy; 2026 <strong>Luke W. Zearfoss</strong>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

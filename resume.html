@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="darkreader-lock">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#081224" media="(prefers-color-scheme: dark)">
+  <title>Resume — Luke W. Zearfoss</title>
+  <meta name="description" content="Resume of Luke W. Zearfoss.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    :root {
+      --bg: #f6f2e9;
+      --paper: #fffdf8;
+      --text: #0e244c;
+      --top-bar: #0e244c;
+      --gold: #b08a47;
+      --link: #0e244c;
+      --visited: #6b2d6c;
+      --hover: #8b1e3f;
+      --muted: #4b5563;
+      --rule: #d6cbb8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081224;
+        --paper: #0e1c36;
+        --text: #f3eee3;
+        --top-bar: #d4af6a;
+        --gold: #d4af6a;
+        --link: #f3eee3;
+        --visited: #c9a9dc;
+        --hover: #e6c88a;
+        --muted: #a8b4c7;
+        --rule: #243656;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background-color: var(--bg);
+      min-height: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      margin: 0;
+      min-height: 100dvh;
+      padding: 20px 16px 32px;
+      line-height: 1.45;
+    }
+
+    a:link { color: var(--link); }
+    a:visited { color: var(--visited); }
+    a:hover { color: var(--hover); }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background-color: var(--paper);
+      border: 1px solid var(--rule);
+      border-top: 4px solid var(--top-bar);
+      padding: 22px 28px 22px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .wordmark {
+      margin: 0;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .wordmark .cap { font-size: 1.9rem; }
+    .wordmark .rest { font-size: 1.25rem; }
+
+    .subnav {
+      margin: 10px 0 0;
+      font-size: 0.92rem;
+      color: var(--gold);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 10px;
+    }
+
+    .subnav a { font-weight: bold; }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 14px 0;
+    }
+
+    hr.double-gold {
+      border-top: 2px solid var(--gold);
+      border-bottom: 1px solid var(--rule);
+      height: 3px;
+      margin: 14px 0 16px;
+    }
+
+    .pdf-stage {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .pdf-page {
+      width: 100%;
+      height: auto;
+      display: block;
+      background-color: #ffffff;
+      border: 1px solid var(--rule);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.14);
+    }
+
+    .pdf-status {
+      padding: 36px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .pdf-fallback {
+      width: 100%;
+      padding: 24px;
+      text-align: center;
+      border: 1px solid var(--rule);
+      background-color: var(--bg);
+    }
+
+    .pdf-object {
+      width: 100%;
+      height: 80vh;
+      min-height: 520px;
+      border: 1px solid var(--rule);
+      background-color: #ffffff;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 12px 8px 24px; }
+      .container { padding: 14px 12px 16px; }
+      .wordmark .cap { font-size: 1.55rem; }
+      .wordmark .rest { font-size: 1.05rem; }
+      .subnav { font-size: 0.86rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="wordmark">
+        <span class="cap">L</span><span class="rest">UKE</span>
+        <span class="cap">W.</span>
+        <span class="cap">Z</span><span class="rest">EARFOSS</span>
+      </p>
+      <p class="subnav">
+        <a href="/">&larr; Back to luke.zone</a>
+        <span>&bull;</span>
+        <a href="/resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+        <span>&bull;</span>
+        <a href="/resume.pdf" download="Luke_Zearfoss_Resume.pdf">Download PDF</a>
+      </p>
+    </header>
+
+    <hr class="double-gold">
+
+    <main>
+      <div id="pdf-stage" class="pdf-stage" aria-label="Luke W. Zearfoss Resume PDF">
+        <p class="pdf-status">Loading resume&hellip;</p>
+      </div>
+
+      <noscript>
+        <object
+          data="/resume.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH"
+          type="application/pdf"
+          class="pdf-object"
+          aria-label="Luke W. Zearfoss Resume PDF"
+        >
+          <div class="pdf-fallback">
+            <p>Your browser does not support inline PDF viewing.</p>
+            <p><a href="/resume.pdf">Open or download resume.pdf</a></p>
+          </div>
+        </object>
+      </noscript>
+    </main>
+
+    <hr>
+
+    <footer>
+      Copyright &copy; 2026 <strong>Luke W. Zearfoss</strong>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var stage = document.getElementById("pdf-stage");
+
+      function showFallback() {
+        stage.innerHTML =
+          '<object data="/resume.pdf#toolbar=0&navpanes=0&view=FitH" type="application/pdf" class="pdf-object" aria-label="Luke W. Zearfoss Resume PDF">' +
+          '<div class="pdf-fallback"><p>Unable to render PDF inline.</p><p><a href="/resume.pdf">Open or download resume.pdf</a></p></div>' +
+          '</object>';
+      }
+
+      if (!window.pdfjsLib) {
+        showFallback();
+        return;
+      }
+
+      pdfjsLib.GlobalWorkerOptions.workerSrc =
+        "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+      var pdfDoc = null;
+      var lastRenderedWidth = 0;
+      var renderVersion = 0;
+
+      function renderAllPages() {
+        if (!pdfDoc) return;
+        var containerWidth = Math.floor(stage.clientWidth);
+        if (!containerWidth || Math.abs(containerWidth - lastRenderedWidth) < 16) return;
+        lastRenderedWidth = containerWidth;
+        var currentVersion = ++renderVersion;
+
+        var dpr = Math.min(window.devicePixelRatio || 1, 3);
+        var fragment = document.createDocumentFragment();
+        var canvases = [];
+
+        for (var i = 1; i <= pdfDoc.numPages; i++) {
+          var canvas = document.createElement("canvas");
+          canvas.className = "pdf-page";
+          canvases.push(canvas);
+          fragment.appendChild(canvas);
+        }
+
+        Promise.all(
+          canvases.map(function (canvas, idx) {
+            return pdfDoc.getPage(idx + 1).then(function (page) {
+              var unscaled = page.getViewport({ scale: 1 });
+              var cssScale = containerWidth / unscaled.width;
+              var viewport = page.getViewport({ scale: cssScale * dpr });
+
+              canvas.width = Math.floor(viewport.width);
+              canvas.height = Math.floor(viewport.height);
+              canvas.style.aspectRatio = unscaled.width + " / " + unscaled.height;
+
+              var ctx = canvas.getContext("2d", { alpha: false });
+              return page.render({ canvasContext: ctx, viewport: viewport }).promise;
+            });
+          })
+        ).then(function () {
+          if (currentVersion !== renderVersion) return;
+          stage.innerHTML = "";
+          stage.appendChild(fragment);
+        }).catch(showFallback);
+      }
+
+      pdfjsLib.getDocument("/resume.pdf").promise
+        .then(function (doc) {
+          pdfDoc = doc;
+          renderAllPages();
+        })
+        .catch(showFallback);
+
+      var resizeTimer = null;
+      window.addEventListener("resize", function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(renderAllPages, 150);
+      });
+    });
+  </script>
+</body>
+</html>
